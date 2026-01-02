@@ -1,0 +1,39 @@
+# ============================================
+# ESSENTIAL IGNORES FOR CHATBOT PROJECT
+# ============================================
+
+# Virtual environments (CRITICAL - these are huge!)
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Trained model files (large binary files)
+*.h5
+*.keras
+*.pkl
+*.pickle
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment variables (secrets!)
+.env
+.env.local
+
+# Your existing pickle files (already in git)
+# Uncomment if you want to keep them tracked:
+#!words.pkl
+#!classes.pkl
+
